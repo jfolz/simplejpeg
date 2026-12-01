@@ -19,7 +19,7 @@ jobs:
       STORM_BUDGET: 0.4
     steps:
       - uses: actions/checkout@v6
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.14t'
       - name: Install toolchain
